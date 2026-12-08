@@ -45,13 +45,13 @@
   </image>
   <image id="1" name="d22_wb13.jpg" width="960" height="640">
     <skeleton label="person" source="manual" z_order="0">
-      <points label="1" source="manual" outside="0" occluded="0" points="236.00,524.00"></points>
-      <points label="2" source="manual" outside="0" occluded="0" points="252.00,536.00"></points>
-      <points label="3" source="manual" outside="0" occluded="0" points="223.00,539.00"></points>
-      <points label="4" source="manual" outside="0" occluded="1" points="262.00,550.00"></points>
-      <points label="5" source="manual" outside="0" occluded="1" points="205.00,554.00"></points>
-      <points label="6" source="manual" outside="0" occluded="0" points="294.00,492.00"></points>
-      <points label="7" source="manual" outside="0" occluded="0" points="241.00,497.00"></points>
+      <points label="1" source="manual" outside="0" occluded="0" points="232.00,526.00"></points>
+      <points label="2" source="manual" outside="0" occluded="0" points="236.00,540.00"></points>
+      <points label="3" source="manual" outside="0" occluded="0" points="214.00,529.00"></points>
+      <points label="4" source="manual" outside="0" occluded="1" points="252.00,544.00"></points>
+      <points label="5" source="manual" outside="0" occluded="1" points="200.00,522.00"></points>
+      <points label="6" source="manual" outside="0" occluded="0" points="286.00,500.00"></points>
+      <points label="7" source="manual" outside="0" occluded="0" points="240.00,488.00"></points>
       <points label="8" source="manual" outside="0" occluded="0" points="319.00,473.00"></points>
       <points label="9" source="manual" outside="0" occluded="0" points="233.00,471.00"></points>
       <points label="10" source="manual" outside="0" occluded="0" points="325.00,437.00"></points>
