@@ -1,9 +1,9 @@
 item,question,answer,evidence,reviewer
-1,Mọi person kể cả trẻ đã có box?,,,
-2,Mọi child_seat kể cả ghế trống đã có box?,,,
-3,Seat đúng seat map và trùng ghế có lý do?,,,
-4,Age có căn cứ và ca nghi trẻ đã can_review?,,,
-5,Belt khớp bằng chứng nhìn thấy?,,,
-6,Item đủ cỡ và không phải bộ phận xe?,,,
-7,Box ôm phần nhìn thấy và occluded đúng?,,,
-8,Đã lưu và export XML đủ thuộc tính?,,,
+1,Mọi person kể cả trẻ đã có box?,yes,Đã bổ sung 4 box child bị sót ở d22_wb13.jpg (S3) d22_wb15.jpg (S5) d22_wb17.jpg (S3) và d22_wb20.jpg (S5) nâng tổng box từ 35 lên 39,Bùi Văn Thịnh
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,Đủ box child_seat trên d22_wb04-wb09 d22_wb13 d22_wb15-wb18 d22_wb20 kể cả ghế trống (wb06 wb07 wb17 S5 wb18 wb20 S3),Bùi Văn Thịnh
+3,Seat đúng seat map và trùng ghế có lý do?,yes,100% seat thuộc zoe_rear_v1 (S3/S5); 0 lỗi E_SEAT_LAYOUT hoặc R_DUP_SEAT trên reports/after/issues.csv,Bùi Văn Thịnh
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,Toàn bộ 7 box age=child (wb04 wb05 wb08 wb13 wb15 wb17 wb20) đã kiểm ảnh và bật can_review=true (0 R_CHILD_REVIEW_FLAG),Bùi Văn Thịnh
+5,Belt khớp bằng chứng nhìn thấy?,yes,Đã rà lại belt=not_fastened cho các ca nhìn thấy rõ không cài dây và belt=unknown cho ca tối/khuất (wb01 wb13 wb19),Bùi Văn Thịnh
+6,Item đủ cỡ và không phải bộ phận xe?,yes,Các box item trên wb10 wb12 wb13 wb16 wb19 đều là vật rời đủ cỡ (0 R_SMALL_ITEM),Bùi Văn Thịnh
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Đã đối chiếu box và pose với bản independent_pass2 (2A202604062) và bổ sung pose d22_wb13.jpg + tinh chỉnh wb08 wb20,Bùi Văn Thịnh
+8,Đã lưu và export XML đủ thuộc tính?,yes,Đủ 4 file exports/before/{oms pose}.xml và exports/after/{oms pose}.xml đúng 20 ảnh OMS + 8 ảnh Pose và đã strip-metadata,Bùi Văn Thịnh
