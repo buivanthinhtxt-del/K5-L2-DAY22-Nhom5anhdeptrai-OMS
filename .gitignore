@@ -13,3 +13,5 @@ work/
 reports/
 *.zip
 .DS_Store
+workspace/
+FINAL_REPORT.md
