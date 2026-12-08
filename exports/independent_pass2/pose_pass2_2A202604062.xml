@@ -45,9 +45,9 @@
   </image>
   <image id="1" name="d22_wb13.jpg" width="960" height="640">
     <skeleton label="person" source="manual" z_order="0">
-      <points label="1" source="manual" outside="0" occluded="0" points="232.00,526.00"></points>
-      <points label="2" source="manual" outside="0" occluded="0" points="236.00,540.00"></points>
-      <points label="3" source="manual" outside="0" occluded="0" points="214.00,529.00"></points>
+      <points label="1" source="manual" outside="0" occluded="1" points="232.00,526.00"></points>
+      <points label="2" source="manual" outside="0" occluded="1" points="236.00,540.00"></points>
+      <points label="3" source="manual" outside="0" occluded="1" points="214.00,529.00"></points>
       <points label="4" source="manual" outside="0" occluded="1" points="252.00,544.00"></points>
       <points label="5" source="manual" outside="0" occluded="1" points="200.00,522.00"></points>
       <points label="6" source="manual" outside="0" occluded="0" points="286.00,500.00"></points>
